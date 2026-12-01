@@ -1,0 +1,239 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>El Sazón de la Leña</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Pollería familiar en Lima Norte: pollo a la leña, parrillas y comida criolla. Sedes en Los Olivos, Carabayllo y Comas.">
+<script>document.documentElement.classList.add('js')</script>
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<script src="https://cdn.jsdelivr.net/npm/lucide@0.469.0/dist/umd/lucide.min.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+<script>tailwind.config={theme:{extend:{colors:{forest:{DEFAULT:'#150B06'},brown:{DEFAULT:'#3A2212',light:'#5A3820'},gold:{DEFAULT:'#E8A91E',light:'#F4C95A',dark:'#9A6C0C'},fire:{DEFAULT:'#B3261E',light:'#DF4A35',dark:'#8A1B15'},cream:{DEFAULT:'#FBF3E2',warm:'#F4E8CC'}},fontFamily:{display:['"Playfair Display"','Georgia','serif'],body:['"DM Sans"','system-ui','sans-serif']}}}}</script>
+<style>
+*,*::before,*::after{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font-family:'DM Sans',system-ui,sans-serif;color:#2a1a10;background:#FBF3E2;margin:0}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:#150B06;z-index:60}
+.gut{padding-left:max(24px,env(safe-area-inset-left,0px));padding-right:max(24px,env(safe-area-inset-right,0px))}
+.counter{font-variant-numeric:tabular-nums}
+.hero-bg{background:linear-gradient(to bottom,rgba(14,7,3,.84) 0%,rgba(21,11,6,.64) 55%,rgba(14,7,3,.9) 100%),url('img/hero.jpg');background-size:cover;background-position:center 42%}
+.btn-gold{background:linear-gradient(135deg,#E8A91E 0%,#F4C95A 50%,#E8A91E 100%);background-size:200% 200%;transition:background-position .4s,transform .2s,box-shadow .2s}
+.btn-gold:hover{background-position:right center;transform:translateY(-2px);box-shadow:0 8px 28px rgba(232,169,30,.45)}
+.btn-outline-gold{border:2px solid #E8A91E;color:#9A6C0C;transition:background .2s,color .2s,transform .2s}
+.btn-outline-gold:hover{background:#E8A91E;color:#fff;transform:translateY(-2px)}
+.hero-outline{border:2px solid #E8A91E;color:#F4C95A}.hero-outline:hover{background:#E8A91E;color:#150B06}
+#navbar{top:env(safe-area-inset-top,0px);transition:background .3s,box-shadow .3s}
+#navbar.scrolled{background:#fff!important;box-shadow:0 4px 24px rgba(0,0,0,.1)}
+#navbar.scrolled .nav-link{color:#150B06!important}#navbar.scrolled .nav-link:hover{color:#E8A91E!important}
+#navbar.scrolled .nav-logo-text{color:#150B06!important}#navbar.scrolled .nav-logo-sub{color:#9A6C0C!important}#navbar.scrolled #menu-btn{color:#150B06}
+.program-card{transition:transform .3s,box-shadow .3s;background:#fff}.program-card:hover{transform:translateY(-6px);box-shadow:0 20px 48px rgba(21,11,6,.16)}
+.stat-card{transition:transform .25s}.stat-card:hover{transform:scale(1.03)}
+.gold-divider{width:64px;height:3px;background:#E8A91E}
+.fade-in{transition:opacity .7s ease,transform .7s ease}
+html.js .fade-in{opacity:0;transform:translateY(28px)}
+html.js .fade-in.visible{opacity:1;transform:none}
+::-webkit-scrollbar{width:6px}::-webkit-scrollbar-thumb{background:#E8A91E;border-radius:3px}
+@media(prefers-reduced-motion:reduce){html.js .fade-in{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+.seal-shine{animation:sealShine 3.6s ease-in-out infinite;mix-blend-mode:soft-light}
+.seal-vac .seal-shine{animation-delay:1.2s}
+@keyframes sealShine{0%{transform:translateX(0)}55%,100%{transform:translateX(330px)}}
+.seal{display:block;filter:drop-shadow(0 6px 10px rgba(0,0,0,.28));overflow:visible}
+@media(prefers-reduced-motion:reduce){.seal-shine{animation:none;opacity:0}}
+
+/* movimiento extra: brasas en el hero y humo suave */
+.ember-wrap{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+.ember{position:absolute;bottom:-12px;width:6px;height:6px;border-radius:50%;background:#F4C95A;box-shadow:0 0 10px 3px rgba(232,169,30,.7);opacity:0;animation:emberUp linear infinite}
+@keyframes emberUp{0%{opacity:0;transform:translate(0,0) scale(1)}12%{opacity:.9}100%{opacity:0;transform:translate(var(--dx,20px),-85vh) scale(.3)}}
+@media(prefers-reduced-motion:reduce){.ember{display:none}}
+.logo-glow{animation:glow 3s ease-in-out infinite alternate}
+@keyframes glow{from{box-shadow:0 0 0 0 rgba(232,169,30,.0),0 20px 50px rgba(0,0,0,.5)}to{box-shadow:0 0 50px 8px rgba(232,169,30,.4),0 20px 50px rgba(0,0,0,.5)}}
+@media(prefers-reduced-motion:reduce){.logo-glow{animation:none}}
+
+/* botón y panel de ayuda */
+.nc-btn{position:fixed;right:max(20px,calc(env(safe-area-inset-right,0px) + 12px));bottom:max(20px,calc(env(safe-area-inset-bottom,0px) + 12px));z-index:50;width:56px;height:56px;border-radius:50%;border:0;background:linear-gradient(135deg,#E8A91E,#F4C95A);color:#150B06;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 30px rgba(0,0,0,.35);cursor:pointer;transition:transform .2s}
+.nc-btn:hover{transform:scale(1.06)}
+.nc-panel{position:fixed;right:max(16px,calc(env(safe-area-inset-right,0px) + 8px));bottom:calc(max(20px,calc(env(safe-area-inset-bottom,0px) + 12px)) + 68px);z-index:50;width:min(370px,calc(100vw - 32px));height:min(72vh,520px);background:#fff;border-radius:20px;box-shadow:0 20px 60px rgba(0,0,0,.35);display:none;flex-direction:column;overflow:hidden}
+.nc-panel.open{display:flex}
+.nc-head{background:#150B06;color:#fff;padding:14px 16px;display:flex;align-items:center;justify-content:space-between}
+.nc-head b{font-family:'Playfair Display',Georgia,serif;font-size:17px}.nc-head small{display:block;color:#F4C95A;font-size:12px}
+.nc-x{background:none;border:0;color:#fff;font-size:26px;line-height:1;cursor:pointer}
+.nc-msgs{flex:1;overflow-y:auto;padding:14px;background:#FBF3E2;display:flex;flex-direction:column;gap:8px}
+.nc-m{max-width:88%;padding:9px 13px;border-radius:16px;font-size:14.5px;line-height:1.4;white-space:pre-wrap;word-wrap:break-word}
+.nc-bot{background:#fff;color:#2a1a10;align-self:flex-start;border-bottom-left-radius:4px;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+.nc-me{background:#150B06;color:#fff;align-self:flex-end;border-bottom-right-radius:4px}
+.nc-chips{display:flex;flex-wrap:wrap;gap:8px;padding:10px 12px;border-top:1px solid #eee;background:#fff}
+.nc-chips button{border:1px solid #E8A91E;background:#fff;color:#7a5208;font:inherit;font-size:13.5px;font-weight:600;border-radius:999px;padding:8px 13px;cursor:pointer}
+.nc-chips button:hover{background:#E8A91E;color:#150B06}
+:focus-visible{outline:3px solid #E8A91E;outline-offset:3px}
+</style>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+<defs>
+<linearGradient id="gRim" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F9DC7A"/><stop offset=".3" stop-color="#E8A91E"/><stop offset=".55" stop-color="#9A6C0C"/><stop offset=".8" stop-color="#E8A91E"/><stop offset="1" stop-color="#FBE59A"/></linearGradient>
+<radialGradient id="gGold" cx=".35" cy=".3" r=".9"><stop offset="0" stop-color="#FFF0B0"/><stop offset=".45" stop-color="#F2C94C"/><stop offset="1" stop-color="#C98E14"/></radialGradient>
+<radialGradient id="gSilver" cx=".35" cy=".3" r=".9"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".55" stop-color="#EEF0EC"/><stop offset="1" stop-color="#C9CEC6"/></radialGradient>
+<linearGradient id="gShine" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#FFF8D6" stop-opacity=".95"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<clipPath id="cSeal"><circle cx="100" cy="100" r="98"/></clipPath>
+<path id="pTop" d="M34,100 A66,66 0 0 1 166,100"/>
+<path id="pBot" d="M24,100 A76,76 0 0 0 176,100"/>
+
+<symbol id="sello-lena" viewBox="0 0 200 200">
+<circle cx="100" cy="100" r="98" fill="url(#gRim)"/>
+<circle cx="100" cy="100" r="90" fill="url(#gGold)" stroke="#9A6C0C" stroke-width="1.5"/>
+<circle cx="100" cy="100" r="84" fill="none" stroke="#7A5208" stroke-width="1" opacity=".6"/>
+<text font-family="'Playfair Display',Georgia,serif" font-weight="900" font-size="14" letter-spacing="2" fill="#4A3205" text-anchor="middle"><textPath href="#pTop" startOffset="50%">COCINADO A LA</textPath></text>
+<path d="M100,66 C108,82 126,90 126,112 A26,26 0 0 1 74,112 C74,100 80,94 86,88 C88,94 91,97 94,97 C98,90 99,78 100,66 Z" fill="#FFF3C0" fill-opacity=".6" stroke="#6B4A07" stroke-width="2.4" stroke-linejoin="round"/>
+<path d="M100,98 C105,108 114,111 114,122 A14,14 0 0 1 86,122 C86,114 94,110 100,98 Z" fill="#B3261E" stroke="#6B4A07" stroke-width="1.6"/>
+<text x="100" y="152" font-family="'Playfair Display',Georgia,serif" font-weight="900" font-size="22" fill="#3A2603" text-anchor="middle" textLength="62" lengthAdjust="spacingAndGlyphs">LEÑA</text>
+<g clip-path="url(#cSeal)"><g transform="rotate(20 100 100)"><rect class="seal-shine" x="-120" y="-40" width="70" height="280" fill="url(#gShine)"/></g></g>
+</symbol>
+
+<symbol id="sello-sedes" viewBox="0 0 200 200">
+<circle cx="100" cy="100" r="98" fill="url(#gRim)"/>
+<circle cx="100" cy="100" r="90" fill="url(#gSilver)" stroke="#9A6C0C" stroke-width="1.5"/>
+<circle cx="100" cy="100" r="84" fill="none" stroke="#8A8F86" stroke-width="1"/>
+<circle cx="100" cy="100" r="55" fill="none" stroke="#6C726A" stroke-width="1.6"/>
+<text font-family="'Playfair Display',Georgia,serif" font-weight="900" font-size="14.5" letter-spacing="1.6" fill="#3F453D" text-anchor="middle"><textPath href="#pTop" startOffset="50%">POLLERÍA FAMILIAR</textPath></text>
+<text font-family="'Playfair Display',Georgia,serif" font-weight="900" font-size="15" letter-spacing="2.4" fill="#3F453D" text-anchor="middle"><textPath href="#pBot" startOffset="50%">LIMA NORTE</textPath></text>
+<circle cx="26" cy="100" r="2.6" fill="#6C726A"/><circle cx="174" cy="100" r="2.6" fill="#6C726A"/>
+<text x="100" y="112" font-family="'Playfair Display',Georgia,serif" font-weight="900" font-size="52" fill="#3F453D" text-anchor="middle">5</text>
+<text x="100" y="132" font-family="'DM Sans',system-ui,sans-serif" font-weight="700" font-size="13" letter-spacing="2" fill="#3F453D" text-anchor="middle">SEDES</text>
+<g clip-path="url(#cSeal)"><g transform="rotate(20 100 100)"><rect class="seal-shine" x="-120" y="-40" width="70" height="280" fill="url(#gShine)"/></g></g>
+</symbol>
+</defs></svg>
+
+<nav id="navbar" class="fixed left-0 right-0 z-50 bg-forest/90 backdrop-blur-sm"><div class="max-w-7xl mx-auto gut py-3 flex items-center justify-between">
+<a href="#" class="flex items-center gap-3"><img src="img/logo.jpg" alt="" class="w-11 h-11 rounded-full object-cover shadow-lg border border-gold/60"/><div><div class="nav-logo-text text-white font-display font-bold text-lg leading-none tracking-wide">EL SAZÓN DE LA LEÑA</div><div class="nav-logo-sub text-gold/80 text-[10px] font-body font-medium tracking-widest uppercase mt-0.5">Pollería familiar</div></div></a>
+<ul class="hidden lg:flex items-center gap-8 text-sm font-body font-medium"><li><a href="#nosotros" class="nav-link text-white/80 hover:text-gold transition-colors">Quiénes somos</a></li><li><a href="#carta" class="nav-link text-white/80 hover:text-gold transition-colors">Carta</a></li><li><a href="#sedes" class="nav-link text-white/80 hover:text-gold transition-colors">Sedes</a></li><li><a href="#fiestas" class="nav-link text-white/80 hover:text-gold transition-colors">Fiestas</a></li><li><a href="#delivery" class="inline-block btn-gold text-forest text-sm font-body font-semibold px-5 py-2.5 rounded-full">Delivery</a></li></ul>
+<a href="#delivery" class="hidden lg:inline-block hero-outline text-sm font-body font-semibold px-5 py-2.5 rounded-full transition-colors">Pedir ahora</a>
+<button id="menu-btn" class="lg:hidden text-white" aria-label="Menú" aria-expanded="false"><i data-lucide="menu" class="w-6 h-6"></i></button></div>
+<div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-forest/10 gut py-4 space-y-3"><a href="#nosotros" class="block text-forest/80 hover:text-gold py-1 text-sm">Quiénes somos</a><a href="#carta" class="block text-forest/80 hover:text-gold py-1 text-sm">Carta</a><a href="#sedes" class="block text-forest/80 hover:text-gold py-1 text-sm">Sedes</a><a href="#fiestas" class="block text-forest/80 hover:text-gold py-1 text-sm">Fiestas</a><a href="#delivery" class="block btn-gold text-forest text-sm font-semibold px-5 py-2.5 rounded-full text-center mt-2">Delivery</a></div></nav>
+
+<section class="hero-bg relative min-h-screen flex items-center justify-center text-center gut pt-24 pb-12" style="min-height:100vh"><div class="ember-wrap" id="embers"></div><div class="max-w-4xl mx-auto relative">
+<img src="img/logo.jpg" alt="El Sazón de la Leña" class="logo-glow w-40 h-40 md:w-48 md:h-48 rounded-full object-cover mx-auto mb-8 border-4 border-gold fade-in"/>
+<a href="#sedes" class="inline-flex items-center gap-2 bg-gold/20 border border-gold/40 text-gold text-xs font-body font-semibold px-4 py-2 rounded-full mb-8 tracking-widest uppercase backdrop-blur-sm fade-in"><i data-lucide="map-pin" class="w-3.5 h-3.5"></i> Los Olivos · Carabayllo · Comas</a>
+<h1 class="font-display text-5xl md:text-7xl font-black text-white leading-[1.05] mb-6 fade-in">Pollo a la leña,<br/><span class="text-gold">con sazón de familia</span></h1>
+<p class="text-white/80 font-body text-lg md:text-xl max-w-2xl mx-auto leading-relaxed mb-10 fade-in">Dorado despacio sobre fuego de leña, con parrillas y comida criolla para compartir en el local o en tu casa.</p>
+<div class="flex flex-col sm:flex-row gap-4 justify-center fade-in"><a href="#delivery" class="btn-gold text-forest font-body font-semibold px-8 py-4 rounded-full text-base shadow-xl">Pedir delivery</a><a href="#carta" class="hero-outline font-body font-semibold px-8 py-4 rounded-full text-base transition-colors">Ver la carta</a></div>
+<div class="mt-16 fade-in"><a href="#nosotros" class="inline-flex flex-col items-center text-white/50 hover:text-gold transition-colors gap-2"><span class="text-xs font-body tracking-widest uppercase">Descubre más</span><i data-lucide="chevrons-down" class="w-5 h-5 animate-bounce"></i></a></div></div></section>
+
+<div class="py-8 gut" style="background:linear-gradient(135deg,#E8A91E 0%,#F4C95A 50%,#E8A91E 100%)"><div class="max-w-4xl mx-auto text-center"><p class="font-display text-xl md:text-2xl text-forest font-bold italic leading-relaxed">Pollo a la leña, parrillas y comida criolla</p><p class="text-forest/70 font-body text-sm mt-2 tracking-widest uppercase">Todo el sabor de la leña en un solo lugar</p></div></div>
+
+<section class="bg-white py-20 gut"><div class="max-w-7xl mx-auto"><div class="text-center mb-14 fade-in"><p class="text-gold-dark font-body font-semibold text-sm tracking-widest uppercase mb-3">El Sazón en números</p><h2 class="font-display text-4xl md:text-5xl font-bold text-forest">Sabor que se nota en cada mesa</h2><div class="gold-divider mx-auto mt-5"></div></div>
+<div class="grid grid-cols-2 lg:grid-cols-4 gap-5">
+<div class="stat-card fade-in bg-forest rounded-2xl p-6 md:p-8 text-center"><i data-lucide="store" class="w-8 h-8 text-gold mx-auto mb-4"></i><div class="font-display text-5xl md:text-6xl font-black text-gold counter" data-target="5">5</div><p class="text-white/70 font-body text-sm mt-3">sedes en Lima Norte</p></div>
+<div class="stat-card fade-in bg-forest rounded-2xl p-6 md:p-8 text-center"><i data-lucide="map-pin" class="w-8 h-8 text-gold mx-auto mb-4"></i><div class="font-display text-5xl md:text-6xl font-black text-gold counter" data-target="3">3</div><p class="text-white/70 font-body text-sm mt-3">distritos: Los Olivos, Carabayllo y Comas</p></div>
+<div class="stat-card fade-in bg-forest rounded-2xl p-6 md:p-8 text-center"><i data-lucide="bike" class="w-8 h-8 text-gold mx-auto mb-4"></i><div class="font-display text-5xl md:text-6xl font-black text-gold counter" data-target="2">2</div><p class="text-white/70 font-body text-sm mt-3">líneas de delivery en Carabayllo</p></div>
+<div class="stat-card fade-in bg-forest rounded-2xl p-6 md:p-8 text-center"><i data-lucide="chef-hat" class="w-8 h-8 text-gold mx-auto mb-4"></i><div class="font-display text-5xl md:text-6xl font-black text-gold counter" data-target="4">4</div><p class="text-white/70 font-body text-sm mt-3">especialidades en la carta</p></div>
+</div></div></section>
+
+<section id="carta" class="py-20 gut" style="background:#FBF3E2"><div class="max-w-7xl mx-auto"><div class="text-center mb-14 fade-in"><p class="text-gold-dark font-body font-semibold text-sm tracking-widest uppercase mb-3">La carta</p><h2 class="font-display text-4xl md:text-5xl font-bold text-forest">Lo que sale de nuestra leña</h2><div class="gold-divider mx-auto mt-5"></div><p class="text-forest/70 max-w-xl mx-auto mt-5">Un plato estrella, parrillas para compartir y la comida criolla de siempre.</p></div>
+<div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+<article class="program-card fade-in rounded-2xl overflow-hidden shadow-md border-t-4 border-fire"><div class="p-7"><div class="w-14 h-14 rounded-xl bg-fire/10 text-fire flex items-center justify-center mb-5"><i data-lucide="flame" class="w-7 h-7"></i></div><h3 class="font-display text-2xl font-bold text-forest mb-3">Pollo a la leña</h3><p class="text-forest/70 text-[15px] leading-relaxed">El plato de la casa. Cocción lenta a la leña que le da su sabor ahumado.</p><span class="inline-block mt-5 text-xs font-semibold tracking-widest uppercase text-fire">Especialidad</span></div></article>
+<article class="program-card fade-in rounded-2xl overflow-hidden shadow-md border-t-4 border-gold"><div class="p-7"><div class="w-14 h-14 rounded-xl bg-gold/15 text-gold-dark flex items-center justify-center mb-5"><i data-lucide="beef" class="w-7 h-7"></i></div><h3 class="font-display text-2xl font-bold text-forest mb-3">Parrillas y combos</h3><p class="text-forest/70 text-[15px] leading-relaxed">Parrilla Fina y combos con pollo, anticucho, chorizo, papas, ensalada y cremas de la casa.</p><span class="inline-block mt-5 text-xs font-semibold tracking-widest uppercase text-gold-dark">Para compartir</span></div></article>
+<article class="program-card fade-in rounded-2xl overflow-hidden shadow-md border-t-4 border-brown"><div class="p-7"><div class="w-14 h-14 rounded-xl bg-brown/10 text-brown flex items-center justify-center mb-5"><i data-lucide="utensils-crossed" class="w-7 h-7"></i></div><h3 class="font-display text-2xl font-bold text-forest mb-3">Criollo y fusión</h3><p class="text-forest/70 text-[15px] leading-relaxed">Lomo saltado, chaufa criollo y fetuccini a la huancaína.</p><span class="inline-block mt-5 text-xs font-semibold tracking-widest uppercase text-brown">Para variar</span></div></article>
+<article class="program-card fade-in rounded-2xl overflow-hidden shadow-md border-t-4 border-fire-light"><div class="p-7"><div class="w-14 h-14 rounded-xl bg-fire-light/10 text-fire flex items-center justify-center mb-5"><i data-lucide="glass-water" class="w-7 h-7"></i></div><h3 class="font-display text-2xl font-bold text-forest mb-3">Bebidas frozen</h3><p class="text-forest/70 text-[15px] leading-relaxed">Frozen bien fríos para acompañar la parrilla.</p><span class="inline-block mt-5 text-xs font-semibold tracking-widest uppercase text-fire">Para refrescar</span></div></article>
+</div></div></section>
+
+<section id="nosotros" class="py-20 gut" style="background:linear-gradient(180deg,#150B06 0%,#2A1609 100%)"><div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-14 items-center">
+<div class="fade-in"><p class="text-gold font-body font-semibold text-sm tracking-widest uppercase mb-3">Quiénes somos</p><h2 class="font-display text-4xl md:text-5xl font-bold text-white leading-tight">Un negocio de familia que creció con la leña</h2><div class="gold-divider mt-5"></div>
+<p class="text-white/75 leading-relaxed mt-6">Todo empezó con una pareja que llegó de Cajamarca a Lima y trabajó en el rubro de las pollerías. Con ese oficio aprendido abrieron su primer local en Santa Luzmila y, con el tiempo, llegaron a otras zonas de Lima Norte.</p>
+<p class="text-white/75 leading-relaxed mt-4">Hoy somos cinco sedes entre Los Olivos, Carabayllo y Comas, con la misma idea de siempre: cocinar con leña y servir en la mesa lo que haríamos en casa.</p>
+<p class="font-display italic text-2xl md:text-3xl text-gold-light leading-snug mt-8 border-l-4 border-gold pl-5">“De la chacra a la olla y de la olla al plato.”</p></div>
+<div class="fade-in flex flex-col items-center gap-8"><img src="img/local.jpg" alt="Local de El Sazón de la Leña en Carabayllo" class="w-full rounded-2xl border border-gold/40 shadow-2xl object-cover" style="aspect-ratio:2/1"/>
+<div class="flex gap-8 justify-center"><svg class="seal seal-zoo" width="130" height="130" viewBox="0 0 200 200" role="img" aria-label="Cocinado a la leña"><use href="#sello-lena"/></svg><svg class="seal seal-vac" width="130" height="130" viewBox="0 0 200 200" role="img" aria-label="Cinco sedes en Lima Norte"><use href="#sello-sedes"/></svg></div></div>
+</div></section>
+
+<section id="fiestas" class="py-12 gut" style="background:linear-gradient(135deg,#8A1B15,#B3261E 55%,#8A1B15)"><div class="max-w-5xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-left fade-in"><div><p class="text-gold-light text-xs font-semibold tracking-widest uppercase mb-2">Temporada de Fiestas 2026</p><h2 class="font-display text-3xl md:text-4xl font-bold text-white">Reúne a la familia con pollo a la leña</h2><p class="text-white/85 mt-3 max-w-xl">Pregunta por los combos y promociones de temporada al hacer tu pedido.</p></div><a href="#delivery" class="btn-gold text-forest font-body font-semibold px-8 py-4 rounded-full shrink-0 shadow-xl">Hacer mi pedido</a></div></section>
+
+<section id="sedes" class="bg-white py-20 gut"><div class="max-w-7xl mx-auto"><div class="text-center mb-14 fade-in"><p class="text-gold-dark font-body font-semibold text-sm tracking-widest uppercase mb-3">Dónde estamos</p><h2 class="font-display text-4xl md:text-5xl font-bold text-forest">Cinco sedes en Lima Norte</h2><div class="gold-divider mx-auto mt-5"></div></div>
+<div class="grid md:grid-cols-3 gap-6">
+<div class="program-card fade-in rounded-2xl shadow-md border border-gold/30 p-8"><i data-lucide="map-pin" class="w-8 h-8 text-fire mb-4"></i><h3 class="font-display text-2xl font-bold text-forest mb-2">Los Olivos</h3><p class="text-forest/70 text-[15px] leading-relaxed">Atención en el local, para llevar y delivery.</p></div>
+<div class="program-card fade-in rounded-2xl shadow-md border border-gold/30 p-8"><i data-lucide="map-pin" class="w-8 h-8 text-fire mb-4"></i><h3 class="font-display text-2xl font-bold text-forest mb-2">Carabayllo</h3><p class="text-forest/70 text-[15px] leading-relaxed">Local de esquina con fachada de ladrillo y letras doradas. Delivery: 401 1461 y 547 3626.</p></div>
+<div class="program-card fade-in rounded-2xl shadow-md border border-gold/30 p-8"><i data-lucide="map-pin" class="w-8 h-8 text-fire mb-4"></i><h3 class="font-display text-2xl font-bold text-forest mb-2">Comas</h3><p class="text-forest/70 text-[15px] leading-relaxed">Donde está Santa Luzmila, el primer local de la familia.</p></div>
+</div>
+<p class="text-center text-forest/60 text-sm mt-8 fade-in">Las direcciones exactas se confirman por teléfono o en nuestra página de Facebook. Hay más afluencia los fines de semana por la noche.</p></div></section>
+
+<section id="delivery" class="py-20 gut" style="background:linear-gradient(180deg,#150B06,#2A1609)"><div class="max-w-5xl mx-auto"><div class="text-center mb-12 fade-in"><p class="text-gold font-body font-semibold text-sm tracking-widest uppercase mb-3">Delivery</p><h2 class="font-display text-4xl md:text-5xl font-bold text-white">Pide y te lo llevamos caliente</h2><div class="gold-divider mx-auto mt-5"></div><p class="text-white/70 mt-5 max-w-xl mx-auto">Llama a cualquiera de estas líneas del local de Carabayllo. Para otras sedes, consulta por Facebook.</p></div>
+<div class="grid md:grid-cols-2 gap-6">
+<div class="stat-card fade-in border-2 border-gold rounded-2xl p-7 flex items-center justify-between gap-4 flex-wrap" style="background:linear-gradient(135deg,#2c170d,#1a0f09)"><div><p class="text-white/60 text-xs tracking-widest uppercase">Línea 1</p><a href="tel:+5114011461" class="font-display text-4xl md:text-5xl font-black text-gold-light counter">401 1461</a></div><button class="copy btn-outline-gold rounded-full px-5 py-2.5 text-sm font-semibold inline-flex items-center gap-2" style="color:#F4C95A" data-copy="4011461" type="button"><i data-lucide="copy" class="w-4 h-4"></i><span>Copiar</span></button></div>
+<div class="stat-card fade-in border-2 border-gold rounded-2xl p-7 flex items-center justify-between gap-4 flex-wrap" style="background:linear-gradient(135deg,#2c170d,#1a0f09)"><div><p class="text-white/60 text-xs tracking-widest uppercase">Línea 2</p><a href="tel:+5115473626" class="font-display text-4xl md:text-5xl font-black text-gold-light counter">547 3626</a></div><button class="copy btn-outline-gold rounded-full px-5 py-2.5 text-sm font-semibold inline-flex items-center gap-2" style="color:#F4C95A" data-copy="5473626" type="button"><i data-lucide="copy" class="w-4 h-4"></i><span>Copiar</span></button></div>
+</div>
+<p class="text-center text-white/70 max-w-2xl mx-auto mt-12 fade-in">Los clientes elogian con frecuencia el sabor y la sazón del pollo a la leña. Algunos comentan que la atención y el ambiente pueden variar según el momento de la visita.</p></div></section>
+
+<footer class="py-12 gut" style="background:#080402;border-top:1px solid rgba(232,169,30,.25)"><div class="max-w-7xl mx-auto flex flex-col md:flex-row gap-8 md:items-center justify-between"><div class="flex items-center gap-3"><img src="img/logo.jpg" alt="" class="w-12 h-12 rounded-full object-cover border border-gold/60"/><div><div class="font-display text-xl font-bold text-gold">El Sazón de la Leña</div><p class="text-white/50 text-sm">Pollería familiar · Los Olivos, Carabayllo y Comas</p></div></div>
+<div class="flex gap-4"><a href="https://www.facebook.com/PolleriaElSazonDeLaLena" target="_blank" rel="noopener" class="hero-outline rounded-full px-5 py-2.5 text-sm font-semibold inline-flex items-center gap-2 transition-colors"><i data-lucide="facebook" class="w-4 h-4"></i> Facebook</a><a href="https://www.instagram.com/reel/DGd-ecLywGN/" target="_blank" rel="noopener" class="hero-outline rounded-full px-5 py-2.5 text-sm font-semibold inline-flex items-center gap-2 transition-colors"><i data-lucide="instagram" class="w-4 h-4"></i> Instagram</a></div>
+<p class="text-white/40 text-sm">© 2026 El Sazón de la Leña</p></div></footer>
+
+<button class="nc-btn" id="nc-btn" aria-label="Ayuda para tu pedido" aria-expanded="false"><i data-lucide="message-circle"></i></button>
+<div class="nc-panel" id="nc-panel" role="dialog" aria-label="Ayuda"><div class="nc-head"><div><b>El Sazón de la Leña</b><small>¿En qué te ayudamos?</small></div><button class="nc-x" id="nc-x" aria-label="Cerrar">×</button></div>
+<div class="nc-msgs" id="nc-msgs"><div class="nc-m nc-bot">¡Hola! Soy el asistente de El Sazón de la Leña. Elige una opción:</div></div>
+<div class="nc-chips" id="nc-chips"><button data-q="carta">¿Qué venden?</button><button data-q="delivery">Delivery</button><button data-q="sedes">Sedes</button><button data-q="fiestas">Fiestas</button></div></div>
+
+<script>
+(function(){
+  try{ if(window.lucide) lucide.createIcons(); }catch(e){}
+  var nav=document.getElementById('navbar');
+  function onScroll(){ nav.classList.toggle('scrolled', window.scrollY>40); }
+  window.addEventListener('scroll',onScroll,{passive:true}); onScroll();
+  var mb=document.getElementById('menu-btn'), mm=document.getElementById('mobile-menu');
+  mb.addEventListener('click',function(){ var h=mm.classList.toggle('hidden'); mb.setAttribute('aria-expanded',h?'false':'true'); });
+  mm.addEventListener('click',function(e){ if(e.target.tagName==='A'){ mm.classList.add('hidden'); mb.setAttribute('aria-expanded','false'); }});
+
+  /* aparecer al hacer scroll */
+  var fades=document.querySelectorAll('.fade-in');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('visible'); io.unobserve(e.target);} }); },{threshold:.12});
+    fades.forEach(function(el){ io.observe(el); });
+  } else { fades.forEach(function(el){ el.classList.add('visible'); }); }
+
+  /* contadores */
+  var counters=document.querySelectorAll('.counter[data-target]');
+  function run(el){
+    var t=+el.getAttribute('data-target'), s=null, d=1400;
+    function step(ts){ if(!s) s=ts; var p=Math.min((ts-s)/d,1); el.textContent=Math.round(t*(1-Math.pow(1-p,3))); if(p<1) requestAnimationFrame(step); else el.textContent=t; }
+    el.textContent='0'; requestAnimationFrame(step);
+  }
+  if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){
+    var co=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ run(e.target); co.unobserve(e.target);} }); },{threshold:.6});
+    counters.forEach(function(el){ co.observe(el); });
+  }
+
+  /* brasas que suben en el hero */
+  var em=document.getElementById('embers');
+  if(em && !matchMedia('(prefers-reduced-motion: reduce)').matches){
+    for(var i=0;i<18;i++){ var s=document.createElement('span'); s.className='ember';
+      s.style.left=(Math.random()*100)+'%'; s.style.setProperty('--dx',((Math.random()-.5)*120)+'px');
+      s.style.animationDuration=(6+Math.random()*7)+'s'; s.style.animationDelay=(-Math.random()*10)+'s';
+      var z=3+Math.random()*5; s.style.width=z+'px'; s.style.height=z+'px'; em.appendChild(s); }
+  }
+
+  /* copiar teléfonos */
+  document.querySelectorAll('.copy').forEach(function(b){
+    b.addEventListener('click',function(){
+      var lab=b.querySelector('span'), old=lab.textContent, txt=b.getAttribute('data-copy');
+      function done(){ lab.textContent='Copiado'; setTimeout(function(){ lab.textContent=old; },1600); }
+      function fb(){ var el=b.parentNode.querySelector('a'); var r=document.createRange(); r.selectNodeContents(el); var s=getSelection(); s.removeAllRanges(); s.addRange(r); }
+      try{ navigator.clipboard.writeText(txt).then(done,fb); }catch(e){ fb(); }
+    });
+  });
+
+  /* ayuda */
+  var btn=document.getElementById('nc-btn'), panel=document.getElementById('nc-panel'), msgs=document.getElementById('nc-msgs');
+  function toggle(o){ var open=panel.classList.toggle('open',o); btn.setAttribute('aria-expanded',open?'true':'false'); }
+  btn.addEventListener('click',function(){ toggle(); });
+  document.getElementById('nc-x').addEventListener('click',function(){ toggle(false); });
+  var A={
+    carta:'Tenemos pollo a la leña (la especialidad), parrillas y combos con anticucho, chorizo, papas y ensalada, comida criolla como lomo saltado y chaufa criollo, fetuccini a la huancaína y bebidas frozen.',
+    delivery:'Delivery en Carabayllo: 401 1461 y 547 3626. Para otras sedes, escríbenos por Facebook.',
+    sedes:'Tenemos 5 sedes en Los Olivos, Carabayllo y Comas. Las direcciones exactas se confirman por teléfono o Facebook.',
+    fiestas:'En Temporada de Fiestas 2026 pregunta por los combos y promociones al llamar a delivery: 401 1461 o 547 3626.'
+  };
+  document.getElementById('nc-chips').addEventListener('click',function(e){
+    var b=e.target.closest('button'); if(!b) return;
+    var me=document.createElement('div'); me.className='nc-m nc-me'; me.textContent=b.textContent; msgs.appendChild(me);
+    var bot=document.createElement('div'); bot.className='nc-m nc-bot'; bot.textContent=A[b.getAttribute('data-q')]; msgs.appendChild(bot);
+    msgs.scrollTop=msgs.scrollHeight;
+  });
+})();
+</script>
+
+</body></html>
